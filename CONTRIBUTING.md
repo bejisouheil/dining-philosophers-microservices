@@ -59,7 +59,3 @@ Ne réécrire l'historique que sur sa propre branche.
 ## Relire une pull request
 
 Le relecteur vérifie que le code correspond à l'objectif, que les tests couvrent les cas concurrents ou d'erreur, et qu'il comprend le code qu'il valide.
-
-## Utiliser l'IA
-
-Le sujet autorise l'IA comme assistant, pas comme substitut. Tout code proposé par une IA doit être compris, justifié et testé par la personne qui le pousse, et chacun doit pouvoir défendre son implémentation sans l'outil.

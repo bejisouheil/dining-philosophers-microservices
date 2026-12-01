@@ -5,6 +5,5 @@
 **/target
 docs
 k8s
-graphify-out
 *.md
 *.pdf
